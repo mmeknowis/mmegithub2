@@ -1,0 +1,15 @@
+# A Command represents an intention to perform an action or trigger a process in the domain. Commands are typically written in imperative form (e.g., 'Place Order', 'Process Payment'). They represent user actions or system triggers that lead to domain events. Commands can be factory commands used to create instances of aggregate roots.
+type: ddd.command
+label: Command 1
+icon: Function_2
+# technical id uniquely identifying element instance
+uuid: 21aa782b-8101-44d7-a54c-6dc1ece35c87
+# k5-metadata: Id of profile where the element type was defined
+profileId: ddd-profile
+# k5-metadata: Version of profile where the element type was defined
+profileVersion: 1.0.0
+# k5-metadata: Version used for serializing k5 data to filestructure
+serializationVersion: 1.0.0
+creationTs: '1784813428822'
+creator: mme mme
+creatorId: c7417449-37d8-4949-867d-b570a2a3d18a

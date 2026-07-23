@@ -1,0 +1,15 @@
+# An Aggregate represents a cluster of domain objects (entities and value objects) that are treated as a single unit. Aggregates help identify boundaries in the domain model and define consistency boundaries. They group related commands, entities, and value objects together, with one entity designated as the aggregate root.
+type: ddd.aggregate
+label: Aggregate 1
+icon: DataConnected
+# technical id uniquely identifying element instance
+uuid: d0a26f13-1348-415a-a2ed-3b30951bf7c3
+# k5-metadata: Id of profile where the element type was defined
+profileId: ddd-profile
+# k5-metadata: Version of profile where the element type was defined
+profileVersion: 1.0.0
+# k5-metadata: Version used for serializing k5 data to filestructure
+serializationVersion: 1.0.0
+creationTs: '1784813428822'
+creator: mme mme
+creatorId: c7417449-37d8-4949-867d-b570a2a3d18a

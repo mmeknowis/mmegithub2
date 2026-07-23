@@ -1,0 +1,15 @@
+# A Business Error represents an error condition or exception that can occur in the domain. Business errors represent domain-level exceptions that are meaningful to the business, such as validation failures, business rule violations, or domain-specific error conditions. They help model error handling and exception scenarios in the domain.
+type: ddd.business-error
+label: Business error 1
+icon: IncompleteError
+# technical id uniquely identifying element instance
+uuid: ac85c323-4be5-4430-9a66-ab0c776a9bb1
+# k5-metadata: Id of profile where the element type was defined
+profileId: ddd-profile
+# k5-metadata: Version of profile where the element type was defined
+profileVersion: 1.0.0
+# k5-metadata: Version used for serializing k5 data to filestructure
+serializationVersion: 1.0.0
+creationTs: '1784813428822'
+creator: mme mme
+creatorId: c7417449-37d8-4949-867d-b570a2a3d18a

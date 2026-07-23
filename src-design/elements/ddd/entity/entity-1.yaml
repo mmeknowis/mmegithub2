@@ -1,0 +1,15 @@
+# An Entity represents a domain object with a unique identity that persists over time. Entities have an identity that distinguishes them from other entities, even if their attributes change. Entities can be aggregate roots (root entities) or part of an aggregate. They can contain other entities and value objects.
+type: ddd.entity
+label: Entity 1
+icon: Data_1
+# technical id uniquely identifying element instance
+uuid: 99e4e8fc-55c6-4fd2-8289-1ad83cb8bbb9
+# k5-metadata: Id of profile where the element type was defined
+profileId: ddd-profile
+# k5-metadata: Version of profile where the element type was defined
+profileVersion: 1.0.0
+# k5-metadata: Version used for serializing k5 data to filestructure
+serializationVersion: 1.0.0
+creationTs: '1784813428822'
+creator: mme mme
+creatorId: c7417449-37d8-4949-867d-b570a2a3d18a

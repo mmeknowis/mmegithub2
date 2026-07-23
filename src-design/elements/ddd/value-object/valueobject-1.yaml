@@ -1,0 +1,15 @@
+# A Value Object represents a domain concept that is defined entirely by its attributes and has no identity. Value objects are immutable and are compared by value rather than identity. They can contain other value objects to model complex value structures.
+type: ddd.value-object
+label: ValueObject 1
+icon: Object
+# technical id uniquely identifying element instance
+uuid: f9e190ed-0000-4886-a952-5874e4438d1d
+# k5-metadata: Id of profile where the element type was defined
+profileId: ddd-profile
+# k5-metadata: Version of profile where the element type was defined
+profileVersion: 1.0.0
+# k5-metadata: Version used for serializing k5 data to filestructure
+serializationVersion: 1.0.0
+creationTs: '1784813428822'
+creator: mme mme
+creatorId: c7417449-37d8-4949-867d-b570a2a3d18a
