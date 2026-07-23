@@ -1,5 +1,17 @@
 # A Command represents an intention to perform an action or trigger a process in the domain. Commands are typically written in imperative form (e.g., 'Place Order', 'Process Payment'). They represent user actions or system triggers that lead to domain events. Commands can be factory commands used to create instances of aggregate roots.
 type: ddd.command
+relationships:
+  # technical id uniquely identifying element instance
+  - uuid: aac8a1a1-f92f-41ee-b65b-d62629552765
+    # A Triggers relationship indicates that one element triggers a business logic element (command or domain service).
+    type: ddd.triggers
+    relationshipType: default
+    description: ''
+    creator: mme mme
+    creatorId: c7417449-37d8-4949-867d-b570a2a3d18a
+    creationTs: '1784815998819'
+    # Path reference of the target element, if path contains #innerElement/ then it is an inner element with provided uuid in the parent element with path before /innerElement/
+    target: /elements/ddd/domain-service/domain-service-1
 label: Command 1
 icon: Function_2
 # technical id uniquely identifying element instance

@@ -14,7 +14,7 @@ serializationVersion: 1.0.0
 creationTs: '1784813425890'
 creator: mme mme
 creatorId: c7417449-37d8-4949-867d-b570a2a3d18a
-lastModifiedTs: '1784813441698'
+lastModifiedTs: '1784816000253'
 lastModifier: mme mme
 lastModifierId: c7417449-37d8-4949-867d-b570a2a3d18a
 canvasContent:
@@ -93,7 +93,7 @@ canvasContent:
       type: card
       position:
         x: 772
-        'y': -314
+        'y': -592.6666666666667
       height: 175
       width: 300
       initialHeight: 175
@@ -105,12 +105,13 @@ canvasContent:
       measured:
         width: 300
         height: 175
+      dragging: false
     - id: bf78a65e-393e-4b7d-9381-655a7bdeb7ca
       # A Canvas diagram is a free-form drawing surface that allows placing any element types and creating flexible visualizations. Canvas diagrams are ideal for general-purpose modeling, brainstorming, free-form architecture sketches, or any diagram that doesn't fit into a specific structured diagram type. Canvas diagrams support all element types including notes, basic shapes, and model elements from any profile.
       type: card
       position:
-        x: 542.6666666666666
-        'y': -287.33333333333337
+        x: 110.66666666666669
+        'y': -192.6666666666667
       height: 175
       width: 300
       initialHeight: 175
@@ -160,6 +161,28 @@ canvasContent:
         height: 175
       dragging: false
   edges:
+    - zIndex: 3001
+      style:
+        --xy-edge-stroke: '#000000'
+        color: '#000000'
+        strokeWidth: 1
+        strokeDasharray: 0
+      labelStyle:
+        fontSize: 1rem
+      markerEnd: simple_arrow
+      source: 8bf67d06-64e6-45e9-83d1-09edbb713290
+      sourceHandle: bottom-source
+      # Path reference of the target element, if path contains #innerElement/ then it is an inner element with provided uuid in the parent element with path before /innerElement/
+      target: bf78a65e-393e-4b7d-9381-655a7bdeb7ca
+      targetHandle: top-target
+      id: >-
+        xy-edge__8bf67d06-64e6-45e9-83d1-09edbb713290bottom-source-bf78a65e-393e-4b7d-9381-655a7bdeb7catop-target
+      markerStart: none
+      # A Canvas diagram is a free-form drawing surface that allows placing any element types and creating flexible visualizations. Canvas diagrams are ideal for general-purpose modeling, brainstorming, free-form architecture sketches, or any diagram that doesn't fit into a specific structured diagram type. Canvas diagrams support all element types including notes, basic shapes, and model elements from any profile.
+      type: omlEdge
+      data:
+        relationshipId: aac8a1a1-f92f-41ee-b65b-d62629552765
+      selected: false
     - zIndex: 3001
       style:
         --xy-edge-stroke: '#000000'
