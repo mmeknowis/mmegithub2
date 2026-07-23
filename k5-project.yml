@@ -1,0 +1,50 @@
+schemaVersion: /v1/projectConfiguration.schema.json
+acronym: MMEGITHUB2
+displayName: MMEGITHUB2
+icon: Home
+tags:
+  - Architecture and Design
+creationTs: '1784813367012'
+creator: mme mme
+creatorId: c7417449-37d8-4949-867d-b570a2a3d18a
+profiles:
+  - id: basic-shapes-profile
+    version: 1.0.0
+    enabled: true
+  - id: c4-profile
+    version: 1.0.0
+    enabled: true
+  - id: ddd-profile
+    version: 1.0.0
+    enabled: true
+  - id: a3-risks-techdebt-health-profile
+    version: 1.0.0
+    enabled: true
+  - id: basic-collaboration-profile
+    version: 1.0.0
+    enabled: true
+projectType: implementation
+extensions:
+  aggregatePersistenceSupport:
+    databaseType: Mongo
+    enabled: false
+  apiModelling:
+    enabled: false
+  businessEventSupport:
+    enabled: false
+  domainModelling:
+    enabled: false
+  integrationModelling:
+    enabled: false
+  sagaPatternSupport:
+    enabled: false
+projectBaseline:
+  id: architecture
+  version: 1.0.3
+codingAssistantPreferences:
+  - enabled: true
+    id: bob
+  - enabled: true
+    id: copilot
+  - enabled: true
+    id: cursor
